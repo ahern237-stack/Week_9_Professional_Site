@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: docs 
+
+website:
+  title: "Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: projects.qmd
+        text: Past Project
+
+resources:
+  - Exploring The Relationship Betweeen Traffic and Poor Air Quality.pdf
+  - Hernandez_Abigail_Resume_2026.pdf
+
+format:
+  html:
+    theme: flatly
+    fontsize: 1.1rem
+    mainfont: arial
+    fontcolor: "#222222"
+    linkcolor: "#1B6CA8"
+    toc: true
+
+editor: visual
