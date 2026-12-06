@@ -1,0 +1,28 @@
+---
+title: "Past Projects"
+format:
+  html:
+    include-in-header:
+      text: |
+        <script type="module" src="https://js.arcgis.com/5.2/embeddable-components/"></script>
+editor: visual
+---
+## Air Quality Analysis
+**Exploring the Relationship Between Traffic and Poor Air Quality (November 2025)**
+
+At the University of Illinois Chicago, I investigated the relationship between traffic patterns and aggregated data of daily air quality. My main goal was understanding the impact major Chicago Department of Transportation (CDOt) operated roads had on hyper-local levels of PM2.5.
+
+Data was obtained from 2024 CDOT traffic reports and aggregated Chicago Data Portal "AirNOW" air quality reports. 
+
+[Download Full Project Report (PDF)](Exploring The Relationship Between Traffic and Poor Air Quality.pdf)
+
+---
+
+### Resources for Action
+**Geo-spatial Analysis of Resources Across Chicago (November 2026)**
+
+As Graduate Assistant for The Center of Extreme Conditions and Health Excellence at UIC, I produced an interactive map of local community resources for the Center's dashboard. 
+
+```{=html}
+<arcgis-embedded-map style="display:block;height:600px;width:100%;" item-id="237fe4522b7d49038d709ba969c4a894" theme="light" heading-enabled legend-enabled share-enabled time-bar-enabled center="-87.64524870782108,41.80253875603915" scale="288895.2771445" portal-url="https://univofillinois.maps.arcgis.com"></arcgis-embedded-map>
+```

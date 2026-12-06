@@ -9,7 +9,7 @@ website:
       - href: index.qmd
         text: About
       - href: projects.qmd
-        text: Past Project
+        text: Past Projects
 
 resources:
   - Exploring The Relationship Betweeen Traffic and Poor Air Quality.pdf
@@ -19,7 +19,7 @@ format:
   html:
     theme: flatly
     fontsize: 1.1rem
-    mainfont: arial
+    mainfont: Georgia
     fontcolor: "#222222"
     linkcolor: "#1B6CA8"
     toc: true
