@@ -8,3 +8,27 @@ Policy analyst in the city of Chicago, open to roles in Policy and Transportatio
 
 ```{r}
 ```
+---
+title: "About"
+image: images/IMG_6404.jpg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 15em
+  links:
+    - text: Email
+      icon: envelope
+      href: mailto:ahern237@uic.edu
+    - text: GitHub
+      icon: github
+      href: https://github.com/ahern237-stack
+    - text: Resume
+      icon: file-text
+      href: Hernandez_Abigail_Resume_2026.pdf
+    - text: LinkedIn
+      icon: linkedin
+      href: https://www.linkedin.com/in/abigail-hernandez-996048236
+
+---
+
+My name is Abigail Hernandez, a second year, Science in Civic Analytics masters student at the University of Illinois at Chicago. I am passionate about the use of data analysis to supplement the experience of Chicago residents facing injustice to produce change at the legislative level. Through my previous roles, I have developed skills such as  community outreach, conducting research interviews and creating maps for geo-spatial analysis.
