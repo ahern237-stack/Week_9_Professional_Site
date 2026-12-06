@@ -17,8 +17,7 @@ Data was obtained from 2024 CDOT traffic reports and aggregated Chicago Data Por
 [Download Full Project Report (PDF)](Exploring The Relationship Between Traffic and Poor Air Quality.pdf)
 
 ---
-
-### Resources for Action
+## Mapping Chicago Resources for Action
 **Geo-spatial Analysis of Resources Across Chicago (November 2026)**
 
 As Graduate Assistant for The Center of Extreme Conditions and Health Excellence at UIC, I produced an interactive map of local community resources for the Center's dashboard. 
