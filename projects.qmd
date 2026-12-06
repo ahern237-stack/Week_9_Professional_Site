@@ -10,7 +10,7 @@ editor: visual
 ## Air Quality Analysis
 **Exploring the Relationship Between Traffic and Poor Air Quality (November 2025)**
 
-At the University of Illinois Chicago, I investigated the relationship between traffic patterns and aggregated data of daily air quality. My main goal was understanding the impact major Chicago Department of Transportation (CDOt) operated roads had on hyper-local levels of PM2.5.
+At the University of Illinois Chicago, I investigated the relationship between traffic patterns and aggregated data of daily air quality. My main goal was understanding the impact major Chicago Department of Transportation (CDOT) operated roads had on hyper-local levels of PM2.5.
 
 Data was obtained from 2024 CDOT traffic reports and aggregated Chicago Data Portal "AirNOW" air quality reports. 
 
