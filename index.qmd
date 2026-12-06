@@ -19,4 +19,4 @@ about:
       icon: linkedin
       href: https://www.linkedin.com/in/abigail-hernandez-996048236
 ---
- My name is Abigail Hernandez, a second year, Science in Civic Analytics masters student at the University of Illinois at Chicago. I am passionate about the use of data analysis to supplement the experience of Chicago residents facing injustice to produce change at the legislative level. Through my previous roles, I have developed skills such as community outreach, conducting research interviews and creating maps for geo-spatial analysis.
+My name is Abigail Hernandez, a second year, Science in Civic Analytics masters student at the University of Illinois at Chicago. I am passionate about the use of data analysis to supplement the experience of Chicago residents facing injustice to produce change at the legislative level. Through my previous roles, I have developed skills such as community outreach, conducting research interviews and creating maps for geo-spatial analysis.
