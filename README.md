@@ -6,7 +6,8 @@ University of Illinois Chicago
 #Professional Portfolio Project
 
 This assignment requires the use of quarto to build a professional portfolio.
-Github stores project updates through commits made from RStudio. 
+Github stores project updates through commits made from RStudio. Website will 
+serve as a functioning professional portfolio.
 
 #Landing page source code obtained from: 
 Quarto website template accessed through quarto.org 
