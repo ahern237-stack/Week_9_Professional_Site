@@ -1,6 +1,9 @@
 project:
   type: website
-  output-dir: docs 
+  output-dir: docs
+  resources:
+    - Exploring The Relationship Betweeen Traffic and Poor Air Quality.pdf
+    - Hernandez_Abigail_Resume_2026.pdf
 
 website:
   title: "Portfolio"
@@ -10,10 +13,6 @@ website:
         text: About
       - href: projects.qmd
         text: Past Projects
-
-resources:
-  - Exploring The Relationship Betweeen Traffic and Poor Air Quality.pdf
-  - Hernandez_Abigail_Resume_2026.pdf
 
 format:
   html:
