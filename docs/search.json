@@ -1,16 +1,30 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Abigail Hernandez",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Past Projects",
     "section": "",
-    "text": "Portfolio\nPolicy analyst in the city of Chicago, open to roles in Policy and Transportation."
+    "text": "Exploring the Relationship Between Traffic and Poor Air Quality (November 2025)\nAt the University of Illinois Chicago, I investigated the relationship between traffic patterns and aggregated data of daily air quality. My main goal was understanding the impact major Chicago Department of Transportation (CDOt) operated roads had on hyper-local levels of PM2.5.\nData was obtained from 2024 CDOT traffic reports and aggregated Chicago Data Portal “AirNOW” air quality reports.\nDownload Full Project Report (PDF)"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
+    "objectID": "projects.html#air-quality-analysis",
+    "href": "projects.html#air-quality-analysis",
+    "title": "Past Projects",
+    "section": "",
+    "text": "Exploring the Relationship Between Traffic and Poor Air Quality (November 2025)\nAt the University of Illinois Chicago, I investigated the relationship between traffic patterns and aggregated data of daily air quality. My main goal was understanding the impact major Chicago Department of Transportation (CDOt) operated roads had on hyper-local levels of PM2.5.\nData was obtained from 2024 CDOT traffic reports and aggregated Chicago Data Portal “AirNOW” air quality reports.\nDownload Full Project Report (PDF)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ABOUT",
     "section": "",
     "text": "My name is Abigail Hernandez, a second year, Science in Civic Analytics masters student at the University of Illinois at Chicago. I am passionate about the use of data analysis to supplement the experience of Chicago residents facing injustice to produce change at the legislative level. Through my previous roles, I have developed skills such as community outreach, conducting research interviews and creating maps for geo-spatial analysis."
+  },
+  {
+    "objectID": "projects.html#resources-for-action",
+    "href": "projects.html#resources-for-action",
+    "title": "Past Projects",
+    "section": "Resources for Action",
+    "text": "Resources for Action\nGeo-spatial Analysis of Resources Across Chicago (November 2026)\nAs Graduate Assistant for The Center of Extreme Conditions and Health Excellence at UIC, I produced an interactive map of local community resources for the Center’s dashboard."
   }
 ]
